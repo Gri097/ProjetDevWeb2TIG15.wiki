@@ -28,5 +28,5 @@ Numéro de groupe : 15
 Trello :
 https://trello.com/b/zrmeKJCv/developpement-web-2ti
 
-Cockify :
+Clockify :
 https://clockify.me/projects/5e3a92bacaa2c06dc35ae648/edit
