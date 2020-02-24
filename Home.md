@@ -12,7 +12,8 @@ En bref l’écosystème représentant si bien la ville de Louvain-La-Neuve.
 
 ### Construit avec
 
-- Eclipse
+- Webstorm 
+- Pycharm
 
 ### Auteurs
 
