@@ -43,8 +43,8 @@ Différents éléments au développement de ce projet s’apparentent à des con
 **Priorité n°1 :**   
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
-Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page Index contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).
-Les catégories seront donc « Accueil », « Parcours », « Point Biodiversités », « Carte LLN », « Mon compte ».
+Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page Index contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
+Les catégories seront donc « Accueil », « Parcours », « Point Biodiversités », « Carte LLN », « Mon compte ».  
 La catégorie « Carte LLN » contiendra donc la carte de LLN avec tous ses points de repères. 
 
 Il s’agit du développement du site vitrine pour l’instant. 
