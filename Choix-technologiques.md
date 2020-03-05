@@ -23,5 +23,5 @@ De plus, React est beaucoup plus facile à apprendre qu’Angular, et n’agit q
 ## MySQLdb
 Concernant la base de données, nous utiliserons MySQLdb qui est une interface permettant de se connecter à un serveur de base de données MySQL à partir de Python.  
 MySQL étant le plus répandu pour les applications web, il nous suffira amplement à pouvoir insérer/retirer des points de biodiversités. Ces points seront simplement caractérisés par 5 colonnes : NomLatin/NomFrancais/Localisation/Description/Accessibilité  
-Une base de données simple comme celle-ci est donc amplement suffisant. 
+Une base de données simple comme celle-ci est donc amplement suffisante. 
 
