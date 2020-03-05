@@ -73,7 +73,7 @@ Cette base de données pour l'instant est imaginée, de possibles changements de
 **Priorité n°4 :**  
 En tant qu’utilisateur, je veux pouvoir choisir une balade prédéfinie depuis mon smartphone ou ordinateur. 
 
-Un onglet « Parcours » doit figurer sur la barre du menu. Cette sous-page « Parcours » contiendra un outil de filtrage. Il y a aura le choix entre le temps de balade, le type de biodiversité à découvrir (animaux, arbres, …), la distance, etc.
+Un onglet « Parcours » doit figurer sur la barre du menu. Cette sous-page « Parcours » contiendra un outil de filtrage. Il y a aura le choix entre le temps de balade, le type de biodiversité à découvrir (animaux, arbres, …), la distance, d'autre à venir.
 
 Une liste de parcours prédéfinit qui correspondra au filtrage apparaitront alors dynamiquement à l’écran. Chaque parcours renvoie vers une page descriptive de celui-ci. 
 
