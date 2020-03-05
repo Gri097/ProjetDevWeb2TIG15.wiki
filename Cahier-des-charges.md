@@ -47,7 +47,10 @@ Cela consiste à développer le front-end en mettant en place la structure princ
 Sur cette même page "Accueil", figurera la carte de LLN et tous ses points de repères utilisant l'API OpenStreetMap.  
 Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte".  
 
-Il s’agit du développement du site vitrine pour l’instant. 
+Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu :   
+<p align="center">
+   <img size 40% src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/SchemaSiteWeb.png">
+<p/>
 
 **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
