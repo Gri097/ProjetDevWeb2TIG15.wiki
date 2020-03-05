@@ -44,7 +44,7 @@ Différents éléments au développement de ce projet s’apparentent à des con
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
 Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page Index contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
-Les catégories seront donc « Accueil », « Parcours », « Point Biodiversités », « Carte LLN », « Mon compte ».  
+Les catégories seront donc « Accueil », « Parcours », « Points Biodiversités », « Carte LLN », « Mon compte ».  
 La catégorie « Carte LLN » contiendra donc la carte de LLN avec tous ses points de repères. 
 
 Il s’agit du développement du site vitrine pour l’instant. 
@@ -56,7 +56,7 @@ Cette carte, sera sur la page sous l’onglet « Carte LLN ». Chaque point de r
 Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Carte LLN"). 
  
 La carte de LLN ressemblera à celle-ci :  
-![](Cahier des charges/exempleCarteOSM.png)
+![Diagramme](https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/exempeCarteOSM.png =100x50)
 
 **Priorité n°3 :**  
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories.
