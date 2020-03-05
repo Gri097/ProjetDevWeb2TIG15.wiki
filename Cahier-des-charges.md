@@ -88,7 +88,7 @@ En tant qu’utilisateur, lorsque je scan un QR code je veux avoir accès à la 
 
 Cela consiste à développer chaque sous page du site principal afin qu’elles soient accessibles via les QR code.
 
-**Priorité n°7 :** 
+**Priorité n°7 :**  
 En tant qu’utilisateur, lorsque j’accède au site internet depuis mon smartphone, je veux qu’il soit rapide, agréable et intuitif vu la taille de mon smartphone.
 
 Cela implique de développer une interface pour smartphone, en plus de celle d’un PC. Critère d’acceptation : être parfaitement « user friendly ». 
