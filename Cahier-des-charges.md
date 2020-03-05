@@ -51,15 +51,20 @@ Il s’agit du développement du site vitrine pour l’instant.
 
 **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
+
 Cette carte, sera sur la page sous l’onglet « Carte LLN ». Chaque point de repères sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
-Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Carte LLN").  
+Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Carte LLN"). 
+ 
 La carte de LLN ressemblera à celle-ci :  
 ![](Cahier des charges/exempleCarteOSM.png)
 
 **Priorité n°3 :**  
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories.
+
 En cliquant sur un point de la liste, des requêtes avec la base de données se feront automatiquement afin de charger toutes les informations concernant ce point.  
+
 La base de données contiendra plusieurs champs : nom latin, nom français, description, accessibilité (boolean) et du contenu multimédias comme des musiques ou vidéos.  
+
 A savoir que le contenu multimédia ne sera pas stocké sur la DB mais simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).  
 Cette base de données pour l'instant est imaginée, de possibles changements devront être fait lors de la réception de la réelle base de données du client.
 
