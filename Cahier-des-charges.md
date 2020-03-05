@@ -53,11 +53,12 @@ Il s’agit du développement du site vitrine pour l’instant.
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
 Cette carte, sera sur la page sous l’onglet « Carte LLN ». Chaque point de repères sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
-Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Carte LLN"). 
- 
-La carte de LLN ressemblera à celle-ci :  
-![Diagramme](https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/exempeCarteOSM.png)
-
+Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Carte LLN").  
+La carte de LLN ressemblera à celle-ci:  
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/exempeCarteOSM.png"> 
+<p/>
+  
 **Priorité n°3 :**  
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories.
 
@@ -73,7 +74,7 @@ Cette base de données pour l'instant est imaginée, de possibles changements de
 **Priorité n°4 :**  
 En tant qu’utilisateur, je veux pouvoir choisir une balade prédéfinie depuis mon smartphone ou ordinateur. 
 
-Un onglet « Parcours » doit figurer sur la barre du menu. Cette sous-page « Parcours » contiendra un outil de filtrage. Il y a aura le choix entre le temps de balade, le type de biodiversité à découvrir (animaux, arbres, …), la distance, d'autre à venir.
+Un onglet « Parcours » doit figurer sur la barre du menu. Cette sous-page « Parcours » contiendra un outil de filtrage. Il y a aura le choix entre le temps de balade, le type de biodiversité à découvrir (animaux, arbres, …), la distance, etc.
 
 Une liste de parcours prédéfinit qui correspondra au filtrage apparaitront alors dynamiquement à l’écran. Chaque parcours renvoie vers une page descriptive de celui-ci. 
 
