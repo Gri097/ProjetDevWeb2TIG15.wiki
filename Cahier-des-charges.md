@@ -1,5 +1,3 @@
-> Castermane Robin, Cotton Victor, VanDervelden Igor 
- 
 # Parcours Biodiversité
 
 ## Description du contexte du projet
