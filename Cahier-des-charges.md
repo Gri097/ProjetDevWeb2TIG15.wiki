@@ -43,17 +43,17 @@ Différents éléments au développement de ce projet s’apparentent à des con
 **Priorité n°1 :**   
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
-Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page Index contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
-Les catégories seront donc « Accueil », « Parcours », « Points Biodiversités », « Carte LLN », « Mon compte ».  
-La catégorie « Carte LLN » contiendra donc la carte de LLN avec tous ses points de repères. 
+Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
+Sur cette même page "Accueil", figurera la carte de LLN et tous ses points de repères utilisant l'API OpenStreetMap.  
+Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte".  
 
 Il s’agit du développement du site vitrine pour l’instant. 
 
 **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
-Cette carte, sera sur la page sous l’onglet « Carte LLN ». Chaque point de repères sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
-Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Carte LLN").  
+Cette carte, sera sur la page "Accueil". Chaque points de repères sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
+Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Accueil").  
 La carte de LLN ressemblera à celle-ci:  
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/exempeCarteOSM.png"> 
@@ -64,12 +64,10 @@ Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de 
 
 En cliquant sur un point de la liste, des requêtes avec la base de données se feront automatiquement afin de charger toutes les informations concernant ce point.  
 
-La base de données contiendra plusieurs champs : nom latin, nom français, description, accessibilité (boolean) et du contenu multimédias comme des musiques ou vidéos.  
+La base de données contiendra plusieurs champs : nom latin, nom français, description, accessibilité (boolean) et contenu multimédia comme des musiques ou vidéos.  
 
 A savoir que le contenu multimédia ne sera pas stocké sur la DB mais simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).  
 Cette base de données pour l'instant est imaginée, de possibles changements devront être fait lors de la réception de la réelle base de données du client.
-
- 
 
 **Priorité n°4 :**  
 En tant qu’utilisateur, je veux pouvoir choisir une balade prédéfinie depuis mon smartphone ou ordinateur. 
