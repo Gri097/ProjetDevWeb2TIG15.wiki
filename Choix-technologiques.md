@@ -19,7 +19,16 @@ Avec cette bibliothèque il est possible de développer en JavaScript classique,
 Nous utiliserons aussi Flux et Redux afin de compléter au mieux React pour faire de celui-ci un réel framework.   
 De plus, React est beaucoup plus facile à apprendre qu’Angular, et n’agit que très peu sur le DOM. 
 
-# Base de données
+# Base de données  
+### Les différents choix possibles
+
+## MariaDB  
+Lancé par les membres de l'équipe initiale de MySQL, MariaDB travaille activement avec des développeurs externes pour fournir le serveur SQL ouvert le plus complet, le plus stable et le plus sain de l'industrie. MariaDB est conçu comme un remplacement de MySQL(R) avec plus de fonctionnalités, de nouveaux moteurs de stockage, moins de bogues et de meilleures performances.
+## PostegreSQL  
+PostgreSQL est un système de gestion de base de données relationnelle objet avancé qui prend en charge un sous-ensemble étendu de la norme SQL, y compris les transactions, les clés étrangères, les sous-requêtes, les déclencheurs, les types et les fonctions définis par l'utilisateur.
+## MySQL  
+Le logiciel MySQL offre un serveur de base de données SQL (Structured Query Language) très rapide, multithread, multi-utilisateurs et robuste. Le serveur MySQL est destiné aux systèmes de production critiques et à forte charge, ainsi qu'à l'intégration dans des logiciels déployés en masse.  
+### Notre choix
 ## MySQL
 Concernant la base de données, nous utiliserons MySQL qui est une interface permettant de se connecter à un serveur de base de données MySQL à partir de Python.  
 MySQL étant le plus répandu pour les applications web, il nous suffira amplement à pouvoir insérer/retirer des points de biodiversités. Ces points seront simplement caractérisés par 5 colonnes : NomLatin/NomFrancais/Localisation/Description/Accessibilité  
