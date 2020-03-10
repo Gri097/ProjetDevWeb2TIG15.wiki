@@ -12,12 +12,17 @@ Le choix de Bootstrap nous a semblé le plus judicieux pour plusieurs raisons.
 A savoir que notre application s’utilisera principalement sur Smartphone, il nous permettra aisément d’adapter le design pour l’utilisation sur Smartphone.  
 De plus, il nous propose une très grande collection de composants.   
 Enfin, possède une très grande communauté sur qui nous pourront compter pour avoir de l’aide ou plus encore réutiliser les composants de la communauté.  
-
+### Les différents choix possibles
+## Angular  
+Angular est un framework Javascript côté client qui permet de réaliser des applications de type "Single Page Application". Il est basé sur le concept de l'architecture MVC (Model View Controller) qui permet de séparer les données, les vues et les différentes actions que l'on peut effectuer.  
+Le code source d'Angular est écrit en TypeScript. Etant un language typé, il permet de créer des classes, des variables, des signatures de fonction et l'utilisation de modules.
+### Notre choix
 ## React 
-React s’appuie sur une très importante communauté Open Source, ce qui est primordiale lors du développement de notre application.  
+Nous utiliserons dans le cadre ce projet React qui s’appuie sur une très importante communauté Open Source, ce qui est primordiale lors du développement de notre application.  
 Avec cette bibliothèque il est possible de développer en JavaScript classique, ce qui nous laisse une plus grande liberté lors du développement. A savoir que nous maitrisons aisément le Javascript.  
 Nous utiliserons aussi Flux et Redux afin de compléter au mieux React pour faire de celui-ci un réel framework.   
-De plus, React est beaucoup plus facile à apprendre qu’Angular, et n’agit que très peu sur le DOM. 
+De plus, React est beaucoup plus facile à apprendre qu’Angular, et n’agit que très peu sur le DOM car il utilise une DOM virtuel.  
+Concernant le développement mobile, le framework React Native sera utilisé.
 
 # Base de données  
 ### Les différents choix possibles
