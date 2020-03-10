@@ -30,7 +30,7 @@ PostgreSQL est un système de gestion de base de données relationnelle objet av
 Le logiciel MySQL offre un serveur de base de données SQL (Structured Query Language) très rapide, multithread, multi-utilisateurs et robuste. Le serveur MySQL est destiné aux systèmes de production critiques et à forte charge, ainsi qu'à l'intégration dans des logiciels déployés en masse.  
 ### Notre choix
 ## MySQL
-Concernant la base de données, nous utiliserons MySQL qui est une interface permettant de se connecter à un serveur de base de données MySQL à partir de Python.  
+Nous utilisons donc MySQL car c'est un langage de requête structuré, gratuit, facile à prendre en main et est le plus largement utilisé. 
 MySQL étant le plus répandu pour les applications web, il nous suffira amplement à pouvoir insérer/retirer des points de biodiversités. Ces points seront simplement caractérisés par 5 colonnes : NomLatin/NomFrancais/Localisation/Description/Accessibilité  
 Une base de données simple comme celle-ci est donc amplement suffisante. 
 
