@@ -28,14 +28,12 @@ Concernant le développement mobile, le framework React Native sera utilisé.
 ### Les différents choix possibles
 
 ## MariaDB  
-Lancé par les membres de l'équipe initiale de MySQL, MariaDB travaille activement avec des développeurs externes pour fournir le serveur SQL ouvert le plus complet, le plus stable et le plus sain de l'industrie. MariaDB est conçu comme un remplacement de MySQL(R) avec plus de fonctionnalités, de nouveaux moteurs de stockage, moins de bogues et de meilleures performances.
+Lancé par les membres de l'équipe initiale de MySQL, MariaDB travaille activement avec des développeurs externes pour fournir le serveur SQL ouvert le plus complet, le plus stable et le plus sain de l'industrie. MariaDB est conçu comme un remplacement de MySQL(R) avec plus de fonctionnalités, de nouveaux moteurs de stockage, libre de source, moins de bogues et de meilleures performances.
 ## PostegreSQL  
 PostgreSQL est un système de gestion de base de données relationnelle objet avancé qui prend en charge un sous-ensemble étendu de la norme SQL, y compris les transactions, les clés étrangères, les sous-requêtes, les déclencheurs, les types et les fonctions définis par l'utilisateur.
 ## MySQL  
 Le logiciel MySQL offre un serveur de base de données SQL (Structured Query Language) très rapide, multithread, multi-utilisateurs et robuste. Le serveur MySQL est destiné aux systèmes de production critiques et à forte charge, ainsi qu'à l'intégration dans des logiciels déployés en masse.  
 ### Notre choix
 ## MySQL
-Nous utilisons donc MySQL car c'est un langage de requête structuré, gratuit, facile à prendre en main et est le plus largement utilisé.  
-MySQL étant le plus répandu pour les applications web, il nous suffira amplement à pouvoir insérer/retirer des points de biodiversités. Ces points seront simplement caractérisés par 5 colonnes : NomLatin/NomFrancais/Localisation/Description/Accessibilité  
-Une base de données simple comme celle-ci est donc amplement suffisante. 
-
+Nous utilisons donc MySQL car c'est un langage de requête structuré, gratuit (bien que certaines licences soit payant), facile à prendre en main et est le plus largement utilisé.  
+MySQL étant le plus répandu pour les applications web, il nous suffira amplement à pouvoir insérer/retirer des points de biodiversités.
