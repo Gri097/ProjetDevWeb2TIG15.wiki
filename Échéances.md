@@ -33,7 +33,8 @@ Vous devez expliquer les choix technologiques effectués pour votre projet.
 
 Vous devez déjà également montrer un prototype de backend installé qui fonctionne et que vous savez utiliser.
 
-(Exemple: traiter des données, faire des requêtes dessus, vous connecter à une base de données, du développement utile pour votre projet, la structuration de vos fichiers, les frameworks installés, l'intégration éventuelle avec le serveur, etc...)
+(Exemple: traiter des données, faire des requêtes dessus, vous connecter à une base de données, du développement utile pour votre projet, la structuration de vos fichiers, les frameworks installés, l'intégration éventuelle avec le serveur, etc...)  
+Vous pouvez justifier la structure (arborescence) de vos dossiers sur le serveur, à quoi vos fichiers servent, comment ils interagissent, en indiquant quelles sont les sources des bonnes pratiques que vous employez.
 
 ## Coaching n°3  
 Proroype Frontend  (description temporaire)   
@@ -41,25 +42,55 @@ Vous nous montrez que vous maitrisez la technologie front-end sélectionnée. Vo
 
 Idéalement les pages présentées correspondent à un besoin pour votre application.
 
-De plus, vous pourriez déjà l'utiliser en lien avec votre backend, voire votre API.
+De plus, vous pourriez déjà l'utiliser en lien avec votre backend, voire votre API.  
+Vous savez expliquer à quoi ces technologies front servent, à quoi elles sont utiles, comment elles fonctionnent dans le détail, sur base de votre application.
+
+Vous travaillez bien évidemment tous avec un repository git, dans lequel chaque membre du groupe fait quotidiennement ses propres commits.
 
 ## Coaching n°4  
-API (description temporaire)   
-Vous avez réfléchi à l'API que vous aller utiliser, vous l'avez définie et vous avez rédigé sa documentation. (Ressources, Endpoints, paramètres, ...)
+Vous avez réfléchi à l'API que vous aller utiliser, vous l'avez définie et vous avez rédigé sa documentation (ressources, endpoints, paramètres, ...) grâce à un outil adapté.
 
 Vous nous montrez certains services qui fonctionnent.
 
-Idéalement vous gérez l'authentification.  
-## Coaching n°5  
-Collaboration - Equipe (description temporaire)   
-Vous nous expliquez la manière dont fonctionne le groupe, la façon dont vous communiquez, comment vous évaluez l'état du projet, comment vous vous partagez des documents, la manière dont vous vous répartisser les tâches.
+Idéalement, vous avez déjà préparé les jeux de tests.
 
-Vous nous montrez votre utilisation de git, des branches, éventuellement vos timesheets, gestionnaires de tâches, etc...
+Idéalement vous avez déjà implémenté l'usage de certains.
+
+Vous avez réfléchi et défini quelles adresses pourront accéder à chacun des services. Idéalement cela est configuré.
+
+Idéalement vous gérez l'authentification.
+
+Votre base de données devrait déjà être en place, structurée de manière pertinente et accessible depuis votre application.
+
+
+N'oubliez pas la rédaction du résumé de ce que vous avez fait et de la ligne directrice des points que vous aimeriez nous présenter, d'autant plus que le coaching se fera à distance.
+
+
+## Coaching n°5  
+Vous nous expliquez la manière dont fonctionne le groupe, la façon dont vous communiquez, comment vous évaluez l'état du projet, comment vous vous partagez des documents, la manière dont vous vous répartissez les tâches.
+
+Vous nous montrez votre utilisation de git, des branches, quel workflow git vous utilisez, vos timesheets, vos plannings, vos gestionnaires de tâches, etc...
+
+Chacun doit avoir participé à du développement technique et avoir soumis régulièrement et proprement ses propres commits.
+
+Evaluation également de l'avancement global du projet, soutenu par votre bonne organisation.
 ## Coaching n°6  
-Fonctionnalités - User Stories (description temporaire)   
 Vous nous montrez des fonctionnalités prévues dans vos user stories qui fonctionnent (et donc frontend + backend), en nous expliquant le fonctionnement.
 
 Idéalement votre application fonctionne et est correctement installée sur un serveur.
+
+
+Vous disposez bien de la liste ordonnée et numérotée des User Stories dans l'ordre d'importance (backlog). 
+Vous avez détaillé très clairement le fonctionnement des (au moins) 3 ou 4 US les plus importantes/intéressantes de votre projet, pour qu'il n'y ait pas d'ambiguïté lors de l'implémentation. Voir les explications donnée pour le Coaching 1.
+C'est-à-dire par exemple: 
+
+* explications des aspects techniques à réaliser,
+* des US ou TT à réaliser au préalable, 
+* du déroulement de la fonctionnalité de façon "manuel utilisateur",
+* de maquettes pour que la disposition des pages soient claires,
+* des champs à remplir et de leurs types, des textes à afficher (ou de la référence où aller les chercher, ou indiquer s'ils arrivent plus tard),
+* des critères d'acceptation qui déterminent que la US est bien terminée (préciser les données enregistrées, les messages à afficher, les écrans finaux, les mails ou notifications envoyés, ...) 
+...
 ## Coaching n°7  
 Testing (description temporaire) 
 Vous lancez et expliquez vos tests unitaires.
