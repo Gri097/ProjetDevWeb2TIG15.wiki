@@ -42,8 +42,9 @@ Différents éléments au développement de ce projet s’apparentent à des con
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
 Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
-Sur cette même page "Accueil", figurera la carte de LLN et tous ses points de repères utilisant l'API OpenStreetMap.  
+Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap.  
 Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte".  
+Chacune de ces catégories sera cliquable et intégré dynamiquement.
 
 Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu :   
 <p align="center">
@@ -53,7 +54,7 @@ Il s’agit du développement du site vitrine pour l’instant. Voici un schéma
 **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
-Cette carte, sera sur la page "Accueil". Chaque points de repères sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
+Cette carte provenant de l'API OSM, sera sur la page "Accueil". Chaque points de repères (implémenté dynamiquement via la bdd ou sont les coordonnés) sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités"), sous chacune de ces sous-pages un bouton "retour" renverra sur la main page.  
 Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Accueil").  
 La carte de LLN ressemblera à celle-ci:  
 <p align="center">
@@ -63,7 +64,7 @@ La carte de LLN ressemblera à celle-ci:
 **Priorité n°3 :**  
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories.
 
-En cliquant sur un point de la liste, des requêtes avec la base de données se feront automatiquement afin de charger toutes les informations concernant ce point.  
+En cliquant sur un point de la liste, des requêtes avec la base de données via une API se feront automatiquement afin de charger toutes les informations concernant ce point.  
 
 La base de données contiendra plusieurs champs : nom latin, nom français, description, accessibilité (boolean) et contenu multimédia comme des musiques ou vidéos.  
 
