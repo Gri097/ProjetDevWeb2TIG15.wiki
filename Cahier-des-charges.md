@@ -42,7 +42,7 @@ Différents éléments au développement de ce projet s’apparentent à des con
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
 Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
-Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap.  
+Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap, un affichage de celle-ci sans les points de repères est pour l'instant suffisant. 
 Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte".  
 Chacune de ces catégories sera cliquable et intégré dynamiquement.
 
@@ -54,7 +54,8 @@ Il s’agit du développement du site vitrine pour l’instant. Voici un schéma
 **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
-Cette carte provenant de l'API OSM, sera sur la page "Accueil". Chaque points de repères (implémenté dynamiquement via la bdd ou sont les coordonnés) sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités"), sous chacune de ces sous-pages un bouton "retour" renverra sur la main page.  
+Cette carte provenant de l'API OSM, sera sur la page "Accueil". Chaque points de repères (implémenté dynamiquement via la bdd où sont les coordonnées) sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
+Sous chacune de ces sous-pages figurera un bouton "retour" qui renverra sur la page d'Accueil.  
 Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Accueil").  
 La carte de LLN ressemblera à celle-ci:  
 <p align="center">
