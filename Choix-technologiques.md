@@ -35,5 +35,5 @@ PostgreSQL est un système de gestion de base de données relationnelle objet av
 Le logiciel MySQL offre un serveur de base de données SQL (Structured Query Language) très rapide, multithread, multi-utilisateurs et robuste. Le serveur MySQL est destiné aux systèmes de production critiques et à forte charge, ainsi qu'à l'intégration dans des logiciels déployés en masse.  
 ### Notre choix
 ## MySQL
-Nous utilisons donc MySQL car c'est un langage de requête structuré, gratuit (bien que certaines licences soit payant), facile à prendre en main et est le plus largement utilisé.  
+Nous utilisons donc MySQL car c'est un langage de requête structuré, gratuit (bien que certaines licences soit payantes), facile à prendre en main et est le plus largement utilisé.  
 MySQL étant le plus répandu pour les applications web, il nous suffira amplement à pouvoir insérer/retirer des points de biodiversités.
