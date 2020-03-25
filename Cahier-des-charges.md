@@ -68,8 +68,8 @@ Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de 
 En cliquant sur un point de la liste, un appel à notre API sera faite afin de récupérer toutes les informations nécessaires concernant ce point. 
 
 La base de données contiendra 3 tables :  
-Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/Critere2 (à définir). A savoir que les données de localisations ne nous ont pas encore été fournies, mais simplement des emplacements sur une image (très peu précis). 
-Concernant la table Parcours, elle contiendra ces champs-ci :  IdParcours/NomParcours 
+Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/Critere2 (à définir). A savoir que les données de localisations ne nous ont pas encore été fournies, mais simplement des emplacements sur une image (très peu précis).  
+Concernant la table Parcours, elle contiendra ces champs-ci :  IdParcours/NomParcours  
 Concernant la table Famille, elle contiendra ces champs-ci : IdFamille/NomFamille
 
 A savoir que le contenu multimédia ne sera pas stocké sur la DB mais simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).  
