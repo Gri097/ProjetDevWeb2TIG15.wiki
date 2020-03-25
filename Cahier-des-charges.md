@@ -44,7 +44,7 @@ En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordin
 Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
 Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap, un affichage de celle-ci sans les points de repères est pour l'instant suffisant. 
 Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte".  
-Chacune de ces catégories sera cliquable et intégré dynamiquement.
+Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé).
 
 Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu :   
 <p align="center">
@@ -54,7 +54,7 @@ Il s’agit du développement du site vitrine pour l’instant. Voici un schéma
 **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
-Cette carte provenant de l'API OSM, sera sur la page "Accueil". Chaque points de repères (implémenté dynamiquement via la bdd où sont les coordonnées) sera responsive et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
+Cette carte provenant de l'API OSM, sera sur la page "Accueil". Chaque points de repères (implémenté dynamiquement via la bdd où sont les coordonnées) sera cliquable et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
 Sous chacune de ces sous-pages figurera un bouton "retour" qui renverra sur la page d'Accueil.  
 Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Accueil").  
 La carte de LLN ressemblera à celle-ci:  
@@ -65,12 +65,14 @@ La carte de LLN ressemblera à celle-ci:
 **Priorité n°3 :**  
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories.
 
-En cliquant sur un point de la liste, des requêtes avec la base de données via une API se feront automatiquement afin de charger toutes les informations concernant ce point.  
+En cliquant sur un point de la liste, un appel à notre API sera faite afin de récupérer toutes les informations nécessaires concernant ce point. 
 
-La base de données contiendra plusieurs champs : nom latin, nom français, description, accessibilité (boolean) et contenu multimédia comme des musiques ou vidéos.  
+La base de données contiendra 3 tables :  
+Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/Critere2 (à définir). A savoir que les données de localisations ne nous ont pas encore été fournies, mais simplement des emplacements sur une image (très peu précis). 
+Concernant la table Parcours, elle contiendra ces champs-ci :  IdParcours/NomParcours 
+Concernant la table Famille, elle contiendra ces champs-ci : IdFamille/NomFamille
 
 A savoir que le contenu multimédia ne sera pas stocké sur la DB mais simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).  
-Cette base de données pour l'instant est imaginée, de possibles changements devront être fait lors de la réception de la réelle base de données du client.
 
 **Priorité n°4 :**  
 En tant qu’utilisateur, je veux pouvoir choisir une balade prédéfinie depuis mon smartphone ou ordinateur. 
