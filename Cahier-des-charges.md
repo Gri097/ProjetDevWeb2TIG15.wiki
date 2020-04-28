@@ -54,7 +54,7 @@ Il s’agit du développement du site vitrine pour l’instant. Voici un schéma
 **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
-Cette carte provenant de l'API OSM, sera sur la page "Accueil". Chaque points de repères (implémenté dynamiquement via la bdd où sont les coordonnées) sera cliquable et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
+Cette carte provenant de l'API OSM, plus précisément leeflet, sera sur la page "Accueil". Chaque points de repères (implémenté dynamiquement via la bdd où sont les coordonnées) sera cliquable et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
 Sous chacune de ces sous-pages figurera un bouton "retour" qui renverra sur la page d'Accueil.  
 Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Accueil").  
 La carte de LLN ressemblera à celle-ci:  
@@ -66,9 +66,13 @@ La carte de LLN ressemblera à celle-ci:
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories.
 
 En cliquant sur un point de la liste, un appel à notre API sera faite afin de récupérer toutes les informations nécessaires concernant ce point. 
+Appel vers l'API :   
+* http://localhost:8000/api/pointBiodiversite
+* http://localhost:8000/api/parcours
+* http://localhost:8000/api/famille
 
 La base de données contiendra 3 tables :  
-Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/  Critere2 (à définir). A savoir que les données de localisations ne nous ont pas encore été fournies, mais simplement des emplacements sur une image (très peu précis).  
+Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/  Critere2 (à définir)/lat/lng. A savoir que les données de localisations ne nous ont pas encore été fournies, Nous devons donc aller les chercher toutes une par une.  
 Concernant la table Parcours, elle contiendra ces champs-ci :  IdParcours/NomParcours  
 Concernant la table Famille, elle contiendra ces champs-ci : IdFamille/NomFamille
 
