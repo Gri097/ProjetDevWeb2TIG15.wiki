@@ -66,7 +66,8 @@ La carte de LLN ressemblera à celle-ci:
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories.
 
 En cliquant sur un point de la liste, un appel à notre API sera faite afin de récupérer toutes les informations nécessaires concernant ce point. 
-Appel vers l'API :   
+
+Appel vers l'API (pour le moment en localhost, prochainement en ligne) : 
 * http://localhost:8000/api/pointBiodiversite
 * http://localhost:8000/api/parcours
 * http://localhost:8000/api/famille
