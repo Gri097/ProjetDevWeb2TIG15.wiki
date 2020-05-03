@@ -95,6 +95,7 @@ Cela consiste à développer une interface spécialement pour les administrateur
 En tant qu’utilisateur, lorsque je scan un QR code je veux avoir accès à la description de cet endroit via mon smartphone, sous la catégories « Point Biodiversité ».
 
 Cela consiste à développer chaque sous page du site principal afin qu’elles soient accessibles via les QR code.
+Cette sous page sera "la même" que si l'on essaye d'y accéder via les points de la map ou via la liste des points de biodiversités situé sous l'onglet « Points Biodiversités » (US 11).
 
 **Priorité n°7 :**  
 En tant qu’utilisateur, lorsque j’accède au site internet depuis mon smartphone, je veux qu’il soit rapide, agréable et intuitif vu la taille de mon smartphone.
@@ -111,7 +112,7 @@ En tant qu’utilisateur, je veux pouvoir faire une balade personnalisée à l�
 En tant qu’utilisateur, je veux avoir un historique des balades que j’ai déjà fait. Et toutes les informations liées à celles-ci, sous l’onglet « Mon compte ».
 
 **Priorité n°11 :**  
-En tant qu’utilisateur, je veux avoir accès à toutes les informations des différents points via mon ordinateur sans utiliser les QR code. Tout cela depuis le site web via l’onglet « Point Biodiversités » du menu. 
+En tant qu’utilisateur, je veux avoir accès à toutes les informations des différents points via mon ordinateur sans utiliser les QR code. Tout cela depuis le site web via l’onglet « Points Biodiversités » du menu, simplement en cliquant sur le nom d'un point me redirigera vers une page contenant les informations plus détaillé de celui-ci. Et via la map sous l'onglet « accueil » lorsque je clique sur un point de la map, j'accède également aux données de celui-ci (redirection identique, ainsi que identique aussi à la US 6). 
 
 **Priorité n°12 :**  
 En tant qu’utilisateur, je veux pouvoir commencer un parcours depuis n’importe quels points d’intérêts dans LLN sans difficultés. Cela signifie de prendre en compte la position actuelle de l’utilisateur et établir le parcours à partir de cela. 
