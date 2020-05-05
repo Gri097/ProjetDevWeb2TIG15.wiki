@@ -59,7 +59,7 @@ Sous chacune de ces sous-pages figurera un bouton "retour" qui renverra sur la p
 Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Accueil").  
 La carte de LLN ressemblera à celle-ci:  
 <p align="center">
-<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/exempeCarteOSM.png"> 
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/CarteLLN.png"> 
 <p/>
   
 **Priorité n°3 :**  
