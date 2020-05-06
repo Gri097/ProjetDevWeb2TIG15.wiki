@@ -63,8 +63,10 @@ La carte de LLN ressemblera à celle-ci:
 <p/>
   
 **Priorité n°3 :**  
-Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories.
-
+Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories. La page Points Bio devra ressembler à cet exemple :  
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/PointsBio.jpg">
+<p/>
 En cliquant sur un point de la liste, un appel à notre API sera faite afin de récupérer toutes les informations nécessaires concernant ce point. 
 
 Appel vers l'API (pour le moment en localhost, prochainement en ligne) : 
