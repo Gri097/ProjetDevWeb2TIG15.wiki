@@ -42,11 +42,11 @@ Différents éléments au développement de ce projet s’apparentent à des con
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
 Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
-Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap, un affichage de celle-ci sans les points de repères est pour l'instant suffisant. 
+Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap, un affichage de celle-ci sans les contenant tout les points de repère fournit par le client ainsi que d'éventuelles design (couleur par parcours). 
 Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte".  
-Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé).
+Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé), ces catégories seront donc statique. 
 
-Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu :   
+Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu, le design concernant les couleur n'est pas le plus important dans ce développement, mais plutôt l'accès aux sous points afin de bien les retrouver sur notre site:   
 <p align="center">
    <img size 40% src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/SchemaSiteWeb.png">
 <p/>
@@ -54,16 +54,16 @@ Il s’agit du développement du site vitrine pour l’instant. Voici un schéma
 **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
-Cette carte provenant de l'API OSM, plus précisément leeflet, sera sur la page "Accueil". Chaque points de repères (implémenté dynamiquement via la bdd où sont les coordonnées) sera cliquable et renverra vers la sous-page descriptive du point d’intérêt en question (sous l'onglet "Points Biodiversités").  
-Sous chacune de ces sous-pages figurera un bouton "retour" qui renverra sur la page d'Accueil.  
-Et inversement, depuis l'onglet "Points Biodiversités" vers la position de ce point sur la carte (sous l'onglet "Accueil").  
+Cette carte provenant de l'API OSM, plus précisément leeflet, sera sur la page "Accueil". C'est à dire que lorsque je me trouve à n'importe quel endroit du site et que je click sur l'onglet "Acceuil", je serai automatiquement redirigé vers cette carte. Chaque points de repères (implémenté dynamiquement via la base de donnée où sont les coordonnées) sera cliquable et renverra vers la sous-page descriptive du point d’intérêt en question (que nous retrouveront également sous l'onglet "Points Biodiversités"), nous arriverons donc à l'URL ../pointBio/id.  
+Afin de naviguer plus facilement, la bar de navigation contenant les 4 sous points restera accessible sur n'importe quelle sous page de l'application Web.  
 La carte de LLN ressemblera à celle-ci:  
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/CarteLLN.png"> 
 <p/>
   
 **Priorité n°3 :**  
-Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. La liste pourra être filtrée selon leurs catégories. La page Points Bio devra ressembler à cet exemple :  
+Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. Le plus important est en premier lieu d'avoir accès à cette liste. Par la suite une possibilité de filtrage en fonction des familles et/ou des parcours peut faire son apparition. Cette liste contiendra donc simplement le nom Latin de chaque espèces. Chaque nom sera cliquable ainsi pouvant renvoyer vers la description de l'espèce en question (même description que si l'on venait d'un point de la map) l'url sera donc ../pointBio/id.
+La page Points Bio devra ressembler à cet exemple :  
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/PointsBio.jpg">
 <p/>
@@ -75,7 +75,7 @@ Appel vers l'API (pour le moment en localhost, prochainement en ligne) :
 * http://localhost:8000/api/famille
 
 La base de données contiendra 3 tables :  
-Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/  Critere2 (à définir)/lat/lng. A savoir que les données de localisations ne nous ont pas encore été fournies, Nous devons donc aller les chercher toutes une par une.  
+Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/  Critere2 (à définir)/lat/lng.   
 Concernant la table Parcours, elle contiendra ces champs-ci :  IdParcours/NomParcours  
 Concernant la table Famille, elle contiendra ces champs-ci : IdFamille/NomFamille
 
