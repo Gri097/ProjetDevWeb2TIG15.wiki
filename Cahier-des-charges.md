@@ -79,9 +79,7 @@ La base de données contiendra 3 tables :
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/DataBase_Tables.png">
 <p/>
-Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/  Critere2 (à définir)/lat/lng.   
-Concernant la table Parcours, elle contiendra ces champs-ci :  IdParcours/NomParcours  
-Concernant la table Famille, elle contiendra ces champs-ci : IdFamille/NomFamille
+La structure a été divisé en trois table, premièrement par clarté et deuxièmement afin de récupérer les différentes sortes de familles et parcours pour les afficher dynamiquement.
 
 A savoir que le contenu multimédia ne sera pas stocké sur la DB mais simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).  
 
