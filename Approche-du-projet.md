@@ -1,0 +1,34 @@
+# Client
+
+* Un rendez-vous à l'Ephec avec les clients
+* Un échange de mail avec la personne se chargeant du Contact
+
+N'ayant donc eu qu'une seul réunion (à l'Ephec) et peu d'information concernant les besoin du client, nous avons décidé d'avancer avec le peu d'information connue.
+
+# Travail individuel 
+
+## Robin
+
+* Structure de l'arborescence des fichiers (Backend - Frontend) 
+* Implémentation "Backend" du site au complet (Api, création des tables dans la base de donnée,..)
+* Documentation de l'API
+* Finalisation des US 1, 2 et 5
+* Implémentation de la carte (leeflet)
+* Implémentation de la barre de navigation "Responsive" 
+* Structuration du Wiki
+* Cahier des charges/User stories
+* Script data Base
+* React Routing
+
+## Victor
+
+* Script data base
+* Wiki
+* User Stories
+
+## Igor
+
+* Script data base
+* Wiki
+* User Stories
+* Test leeflet
