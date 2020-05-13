@@ -13,3 +13,5 @@ La ressource principalement utilisé est ici le détail des points de biodiversi
 * parcours
 
 Ceci afin de facilement trier par catégorie de famille ou de parcours dynamiquement.
+
+A savoir que d'autre informations concernant le contenu n'a pas encore été fournit par le client. Comme le contenu multimédia mais ce seront simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).
