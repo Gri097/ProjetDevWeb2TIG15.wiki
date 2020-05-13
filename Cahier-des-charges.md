@@ -64,7 +64,7 @@ La carte de LLN ressemblera à celle-ci:
   
 **Priorité n°3 :**  
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. Le plus important est en premier lieu d'avoir accès à cette liste. Par la suite une possibilité de filtrage en fonction des familles et/ou des parcours peut faire son apparition. Cette liste contiendra donc simplement le nom Latin de chaque espèces. Chaque nom sera cliquable ainsi pouvant renvoyer vers la description de l'espèce en question (même description que si l'on venait d'un point de la map) l'url sera donc ../pointBio/id.
-La page Points Bio devra ressembler à cet exemple :  
+La page Points Bio peut s'inspirer de ce design :  
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/PointsBio.jpg">
 <p/>
