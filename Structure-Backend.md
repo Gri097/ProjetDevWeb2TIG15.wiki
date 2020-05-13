@@ -40,4 +40,4 @@ Notre Application contient 3 Modèle (3 classe) :
 * Parcours
 * Famille
 
-Ceux-ci sont après lié aux "serializers". Ils contiennent les champs indiqué lors de la création d'un objet sur la page administration. Pour finir, ils sont liés par des vues permettant d'insérer les queryset à l'url spécifié.
+Ceux-ci sont après lié aux "serializers". Ils contiennent les champs indiqués lors de la création d'un objet sur la page administration. Pour finir, ils sont liés par des vues permettant d'insérer les queryset à l'url spécifié.
