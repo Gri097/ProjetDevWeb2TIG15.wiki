@@ -3,8 +3,14 @@
 ## Détail de la structure des fichiers du Backend
 
 Ici se trouve les 2 dossiers principaux, le premier étant notre application Web ("biodiversite") et le deuxième étant notre projet Web ("projetDevWeb"). 
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/StructureBackend1.png"> 
+<p/>
 
 ## ProjetDevWeb
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/StructureBackend2.png"> 
+<p/>
 Celui-ci contient toutes les configurations ("settings") : 
 * la connexion à la base de donnée;
 * les applications installées (biodiversité, rest_framework, rest_framework_swagger, ..);
@@ -14,6 +20,10 @@ Celui-ci contient toutes les configurations ("settings") :
 
 La fonctionnalité administrateur est géré dans ce dossiers via l'import de "admin" (from django.contrib import admin). Django nous permettant d'avoir une interface administrateur préfaite. 
 ## Biodiversite
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/StructureBackend3.png"> 
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/StructureBackend4.png"> 
+<p/>
 C'est dans celui-ci que notre code est écrit. Il contient un dossier API qui lui même contient un fichier urls.py et comme son nom l'indique il gère toute les urls de notre API (..api/pointBio, ..api/parcours, ..).
 Afin de créer correctement notre API il est nécessaire en Django de créer nos "Modèle". Ce sont de simple classe ou l'on défini chaque propriété de l'objet. Ceux-ci permettre la création des tables dans la base de données, c'est pourquoi il est important de bien définir les champs exact désiré.
 Notre Application contient 3 Modèle (3 classe) :
