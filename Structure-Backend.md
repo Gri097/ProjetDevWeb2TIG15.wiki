@@ -8,7 +8,7 @@ Ici se trouve les 2 dossiers principaux, le premier étant notre application Web
 <p/>
 
 
-## ProjetDevWeb
+### ProjetDevWeb
 Celui-ci contient toutes les configurations ("settings") : 
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/StructureBackend2.png"> 
@@ -21,7 +21,8 @@ Celui-ci contient toutes les configurations ("settings") :
 * etc.
 
 La fonctionnalité administrateur est géré dans ce dossier via l'import de "admin" (from django.contrib import admin). Django nous permettant d'avoir une interface administrateur pré faite. 
-## Biodiversite
+
+### Biodiversite
 Notre application Web se trouve dans ce dossier, c'est donc dans celui-ci que la majorité de notre code est écrit. Il contient un dossier API qui lui même contient un fichier urls.py et comme son nom l'indique, il gère toutes les urls de notre API (..api/pointBio, ..api/parcours, ..).
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/StructureBackend3.png"> 
