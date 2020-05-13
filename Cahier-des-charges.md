@@ -77,7 +77,7 @@ Appel vers l'API (pour le moment en localhost, prochainement en ligne) :
 
 La base de données contiendra 3 tables :  
 <p align="center">
-<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/DataBase_Tables.jpg">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/DataBase_Tables.png">
 <p/>
 Concernant la table PointsBio, elle contiendra ces champs-ci : NomScientifique/NomFrancais/IdFamille/IdParcours/Localisation/EcorcesRemarquables(boolean)/  Critere2 (à définir)/lat/lng.   
 Concernant la table Parcours, elle contiendra ces champs-ci :  IdParcours/NomParcours  
