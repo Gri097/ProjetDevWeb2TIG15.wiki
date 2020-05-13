@@ -22,7 +22,7 @@ Celui-ci contient toutes les configurations ("settings") :
 
 La fonctionnalité administrateur est géré dans ce dossiers via l'import de "admin" (from django.contrib import admin). Django nous permettant d'avoir une interface administrateur préfaite. 
 ## Biodiversite
-Notre application Web ce trouve dans ce dossier, c'est donc en grande partie dans celui-ci que notre code est écrit. Il contient un dossier API qui lui même contient un fichier urls.py et comme son nom l'indique il gère toute les urls de notre API (..api/pointBio, ..api/parcours, ..).
+Notre application Web se trouve dans ce dossier, c'est donc en grande partie dans celui-ci que notre code est écrit. Il contient un dossier API qui lui même contient un fichier urls.py et comme son nom l'indique il gère toute les urls de notre API (..api/pointBio, ..api/parcours, ..).
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/StructureBackend3.png"> 
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/StructureBackend4.png"> 
