@@ -41,8 +41,8 @@ Différents éléments au développement de ce projet s’apparentent à des con
 **Priorité n°1 :**   
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
-Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu et ses différentes catégories, une description du site et du projet (hors base de données).  
-Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap, un affichage de celle-ci sans les contenant tout les points de repère fournit par le client ainsi que d'éventuelles design (couleur par parcours). 
+Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu (barre de navigation qui sera disponible sur chaque sous points) et ses différentes catégories, une description du site et du projet (hors base de données).  
+Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap (leefleat), un affichage de celle-ci contenant tout les points de repère fournit par le client ainsi que d'éventuelles design (couleur par parcours). 
 Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte".  
 Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé), ces catégories seront donc statique. 
 
@@ -55,6 +55,7 @@ Il s’agit du développement du site vitrine pour l’instant. Voici un schéma
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
 Cette carte provenant de l'API OSM, plus précisément leeflet, sera sur la page "Accueil". C'est à dire que lorsque je me trouve à n'importe quel endroit du site et que je click sur l'onglet "Acceuil", je serai automatiquement redirigé vers cette carte. Chaque points de repères (implémenté dynamiquement via la base de donnée où sont les coordonnées) sera cliquable et renverra vers la sous-page descriptive du point d’intérêt en question (que nous retrouveront également sous l'onglet "Points Biodiversités"), nous arriverons donc à l'URL ../pointBio/id.  
+
 Afin de naviguer plus facilement, la bar de navigation contenant les 4 sous points restera accessible sur n'importe quelle sous page de l'application Web.  
 La carte de LLN ressemblera à celle-ci:  
 <p align="center">
