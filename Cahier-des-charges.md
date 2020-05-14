@@ -38,6 +38,11 @@ Différents éléments au développement de ce projet s’apparentent à des con
  
 ## Descriptions des besoins fonctionnelles
 
+### Détail des rôles 
+
+* Utilisateur : Toute personne ayant accès au site avec ou sans compte ainsi que le client
+* Administrateur : Le client uniquement (et nous)
+
 **Priorité n°1 :**   
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
@@ -63,6 +68,8 @@ La carte de LLN ressemblera à celle-ci:
 <p/>
   
 **Priorité n°3 :**  
+En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à une liste afin d'y voir tous les points de repères.
+
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. Le plus important est en premier lieu d'avoir accès à cette liste. Par la suite une possibilité de filtrage en fonction des familles et/ou des parcours peut faire son apparition. Cette liste contiendra donc simplement le nom Latin de chaque espèces. Chaque nom sera cliquable ainsi pouvant renvoyer vers la description de l'espèce en question (même description que si l'on venait d'un point de la map) l'url sera donc ../pointBio/id.
 La page Points Bio peut s'inspirer de ce design :  
 <p align="center">
