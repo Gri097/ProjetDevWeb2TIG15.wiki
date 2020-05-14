@@ -49,12 +49,16 @@ En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordin
 Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu (barre de navigation qui sera disponible sur chaque sous points) et ses différentes catégories. Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte" (brève description de celles-ci):
 
 * Acceuil -> où l'on retrouve la Map de LLN 
+
 (url: .../);
 * Parcours -> où l'on retrouvera les différents parcours réalisable implémenté prochainement 
+
 (url: .../parcours);
 * Points Biodiversités -> ou l'on retrouvera une liste des différents point de biodiversité implémenté prochainement 
+
 (url: .../pointsBio);
 * Mon compte -> ou l'on retrouvera l'accès à la connexion/déconnexion de son compte implémenté prochainement 
+
 (url: .../compte) .
   
 Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé), ces catégories seront donc statique.
