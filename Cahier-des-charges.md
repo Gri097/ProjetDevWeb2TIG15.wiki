@@ -43,20 +43,25 @@ Différents éléments au développement de ce projet s’apparentent à des con
 * Utilisateur : Toute personne ayant accès au site avec ou sans compte ainsi que le client
 * Administrateur : Le client uniquement (et nous)
 
-**Priorité n°1 :**   
+### **Priorité n°1 :**   
 En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordinateur.
 
-Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu (barre de navigation qui sera disponible sur chaque sous points) et ses différentes catégories, une description du site et du projet (hors base de données).  
-Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap (leefleat), un affichage de celle-ci contenant tout les points de repère fournit par le client ainsi que d'éventuelles design (couleur par parcours). 
-Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte".  
-Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé), ces catégories seront donc statique. 
+Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu (barre de navigation qui sera disponible sur chaque sous points) et ses différentes catégories. Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte" (brève description de celles-ci):
 
-Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu, le design concernant les couleur n'est pas le plus important dans ce développement, mais plutôt l'accès aux sous points afin de bien les retrouver sur notre site:   
+* Acceuil -> où l'on retrouve la Map de LLN (../);
+* Parcours -> où l'on retrouvera les différents parcours réalisable (../parcours) implémenté prochainement;
+* Points Biodiversités -> ou l'on retrouvera une liste des différents point de biodiversité (../pointsBio) implémenté prochainement;
+* Mon compte -> ou l'on retrouvera l'accès à la connexion/déconnexion de son compte (../compte) implémenté prochainement.
+  
+Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé), ces catégories seront donc statique.
+Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap (leefleat), un affichage de celle-ci qui contiendra prochainement tout les points de repère fournit par le client. 
+
+Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu, le design concernant les couleurs n'est pas le plus important dans ce développement, mais plutôt l'accès aux sous points afin de bien les retrouver sur notre site:   
 <p align="center">
    <img size 40% src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/SchemaSiteWeb.png">
 <p/>
 
-**Priorité n°2 :**   
+### **Priorité n°2 :**   
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
 
 Cette carte provenant de l'API OSM, plus précisément leeflet, sera sur la page "Accueil". C'est à dire que lorsque je me trouve à n'importe quel endroit du site et que je click sur l'onglet "Acceuil", je serai automatiquement redirigé vers cette carte. Chaque points de repères (implémenté dynamiquement via la base de donnée où sont les coordonnées) sera cliquable et renverra vers la sous-page descriptive du point d’intérêt en question (que nous retrouveront également sous l'onglet "Points Biodiversités"), nous arriverons donc à l'URL ../pointBio/id.  
@@ -67,7 +72,7 @@ La carte de LLN ressemblera à celle-ci:
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/CarteLLN.png"> 
 <p/>
   
-**Priorité n°3 :**  
+### **Priorité n°3 :**  
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à une liste afin d'y voir tous les points de repères.
 
 Sous l'onglet "Points Biodiversités", figurera une liste de tous les points de bioversités disponibles. Le plus important est en premier lieu d'avoir accès à cette liste. Par la suite une possibilité de filtrage en fonction des familles et/ou des parcours peut faire son apparition. Cette liste contiendra donc simplement le nom Latin de chaque espèces. Chaque nom sera cliquable ainsi pouvant renvoyer vers la description de l'espèce en question (même description que si l'on venait d'un point de la map) l'url sera donc ../pointBio/id.
@@ -90,42 +95,42 @@ La structure a été divisé en trois table, premièrement par clarté et deuxi�
 
 A savoir que le contenu multimédia ne sera pas stocké sur la DB mais simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).  
 
-**Priorité n°4 :**  
+### **Priorité n°4 :**  
 En tant qu’utilisateur, je veux pouvoir choisir une balade prédéfinie depuis mon smartphone ou ordinateur. 
 
 Un onglet « Parcours » doit figurer sur la barre du menu. Cette sous-page « Parcours » contiendra un outil de filtrage. Il y a aura le choix entre le temps de balade, le type de biodiversité à découvrir (animaux, arbres, …) et la distance.
 
 Une liste de parcours prédéfinit qui correspondra au filtrage apparaîtront alors dynamiquement à l’écran. Chaque parcours renvoie vers une page descriptive de celui-ci. 
 
-**Priorité n°5 :**   
+### **Priorité n°5 :**   
 En tant qu’administrateur, lorsque je suis sur le site web, je veux avoir accès à tous les points de repères existant et pouvoir les modifier/ajouter/supprimer. 
 
 Cela consiste à développer une interface spécialement pour les administrateurs et leurs donner accès à la gestion de la base de données. Cela se fera à travers des boutons qui feront les requêtes à la base de données. 
 
-**Priorité n°6 :**  
+### **Priorité n°6 :**  
 En tant qu’utilisateur, lorsque je scan un QR code je veux avoir accès à la description de cet endroit via mon smartphone, sous la catégories « Point Biodiversité ».
 
 Cela consiste à développer chaque sous page du site principal afin qu’elles soient accessibles via les QR code.
 Cette sous page sera "la même" que si l'on essaye d'y accéder via les points de la map ou via la liste des points de biodiversités situé sous l'onglet « Points Biodiversités ». C'est à dire même redirection pour l'accès aux informations détaillés d'un point précis sélectionné (US 11).
 
-**Priorité n°7 :**  
+### **Priorité n°7 :**  
 En tant qu’utilisateur, lorsque j’accède au site internet depuis mon smartphone, je veux qu’il soit rapide, agréable et intuitif vu la taille de mon smartphone.
 
 Cela implique de développer une interface pour smartphone, en plus de celle d’un PC. Critère d’acceptation : être parfaitement « user friendly ». 
 
-**Priorité n°8 :**  
+### **Priorité n°8 :**  
 En tant qu’utilisateur, je veux avoir la possibilité de me créer un compte afin de pouvoir stocker diverses informations utiles pour la balade. Comme le parcours choisit, des points d’intérêts mit en favoris. 
 
-**Priorité n°9 :**  
+### **Priorité n°9 :**  
 En tant qu’utilisateur, je veux pouvoir faire une balade personnalisée à l’avance depuis mon ordinateur. Cela implique de sauvegarder celle-ci sous l’onglet « Mon compte ».
 
-**Priorité n°10 :**  
+### **Priorité n°10 :**  
 En tant qu’utilisateur, je veux avoir un historique des balades que j’ai déjà fait. Et toutes les informations liées à celles-ci, sous l’onglet « Mon compte ».
 
-**Priorité n°11 :**  
+### **Priorité n°11 :**  
 En tant qu’utilisateur, je veux avoir accès à toutes les informations des différents points via mon ordinateur sans utiliser les QR code. Tout cela depuis le site web via l’onglet « Points Biodiversités » du menu, simplement en cliquant sur le nom d'un point me redirigera vers une page contenant les informations plus détaillé de celui-ci. Et via la map sous l'onglet « accueil » lorsque je clique sur un point de la map, j'accède également aux données de celui-ci (redirection identique, ainsi que identique aussi à la US 6). 
 
-**Priorité n°12 :**  
+### **Priorité n°12 :**  
 En tant qu’utilisateur, je veux pouvoir commencer un parcours depuis n’importe quels points d’intérêts dans LLN sans difficultés. Cela signifie de prendre en compte la position actuelle de l’utilisateur et établir le parcours à partir de cela. 
  L’utilisateur pourra effectuer cette action sous l’onglet « Parcours », où un bouton « Commencer mon parcours » figurera. 
 
