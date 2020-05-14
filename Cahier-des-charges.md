@@ -109,6 +109,7 @@ A savoir que le contenu multimédia ne sera pas stocké sur la DB mais simplemen
 
 ### **Priorité n°4 :**  
 En tant qu’utilisateur, je veux avoir accès à toutes les informations des différents points via mon ordinateur sans utiliser les QR code.
+
 Tout cela depuis le site web via l’onglet « Points Biodiversités » du menu, le simple faite de cliquer sur le nom d'un point me redirigera vers une page contenant les informations plus détaillée de celui-ci. Et via la map sous l'onglet « accueil » lorsque je clique sur un point de la map, j'accède également aux données de celui-ci.
  
 Le but ici est d’implémenter une page "descriptive" pour les différents points de biodiversités.
