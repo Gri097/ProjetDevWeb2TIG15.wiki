@@ -48,10 +48,10 @@ En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordin
 
 Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu (barre de navigation qui sera disponible sur chaque sous points) et ses différentes catégories. Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte" (brève description de celles-ci):
 
-* Acceuil -> où l'on retrouve la Map de LLN (../);
-* Parcours -> où l'on retrouvera les différents parcours réalisable (../parcours) implémenté prochainement;
-* Points Biodiversités -> ou l'on retrouvera une liste des différents point de biodiversité (../pointsBio) implémenté prochainement;
-* Mon compte -> ou l'on retrouvera l'accès à la connexion/déconnexion de son compte (../compte) implémenté prochainement.
+* Acceuil -> où l'on retrouve la Map de LLN (url: .../);
+* Parcours -> où l'on retrouvera les différents parcours réalisable implémenté prochainement (url: .../parcours);
+* Points Biodiversités -> ou l'on retrouvera une liste des différents point de biodiversité implémenté prochainement (url: .../pointsBio);
+* Mon compte -> ou l'on retrouvera l'accès à la connexion/déconnexion de son compte implémenté prochainement (url: .../compte) .
   
 Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé), ces catégories seront donc statique.
 Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap (leefleat), un affichage de celle-ci qui contiendra prochainement tout les points de repère fournit par le client. 
