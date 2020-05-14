@@ -48,15 +48,19 @@ En tant qu’utilisateur, je veux avoir accès au site internet depuis mon ordin
 
 Cela consiste à développer le front-end en mettant en place la structure principale du site. C’est-à-dire une page "Accueil" contenant une barre de menu (barre de navigation qui sera disponible sur chaque sous points) et ses différentes catégories. Les catégories seront donc "Accueil", "Parcours", "Points Biodiversités", "Mon compte" (brève description de celles-ci):
 
-* Acceuil -> où l'on retrouve la Map de LLN (url: .../);
-* Parcours -> où l'on retrouvera les différents parcours réalisable implémenté prochainement (url: .../parcours);
-* Points Biodiversités -> ou l'on retrouvera une liste des différents point de biodiversité implémenté prochainement (url: .../pointsBio);
-* Mon compte -> ou l'on retrouvera l'accès à la connexion/déconnexion de son compte implémenté prochainement (url: .../compte) .
+* Acceuil -> où l'on retrouve la Map de LLN 
+(url: .../);
+* Parcours -> où l'on retrouvera les différents parcours réalisable implémenté prochainement 
+(url: .../parcours);
+* Points Biodiversités -> ou l'on retrouvera une liste des différents point de biodiversité implémenté prochainement 
+(url: .../pointsBio);
+* Mon compte -> ou l'on retrouvera l'accès à la connexion/déconnexion de son compte implémenté prochainement 
+(url: .../compte) .
   
 Chacune de ces catégories sera cliquable et intégré de façon permanente sur le site (hardcodé), ces catégories seront donc statique.
 Sur cette même page "Accueil", figurera la carte de LLN utilisant l'API OpenStreetMap (leefleat), un affichage de celle-ci qui contiendra prochainement tout les points de repère fournit par le client. 
 
-Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu, le design concernant les couleurs n'est pas le plus important dans ce développement, mais plutôt l'accès aux sous points afin de bien les retrouver sur notre site:   
+Il s’agit du développement du site vitrine pour l’instant. Voici un schéma plus ou moins représentatif du résultat attendu. Ici nous voulons avoir accès à la Map, les points seront affiché prochainement dessus. Le design concernant les couleurs n'est pas le plus important dans ce développement.
 <p align="center">
    <img size 40% src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/SchemaSiteWeb.png">
 <p/>
