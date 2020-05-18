@@ -21,3 +21,4 @@ A savoir que d'autre informations concernant le contenu n'a pas encore été fou
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/BaseDeDonnee/djangoTables.png">
 <p/>
+
