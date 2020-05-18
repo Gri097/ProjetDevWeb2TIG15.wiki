@@ -22,3 +22,7 @@ A savoir que d'autre informations concernant le contenu n'a pas encore été fou
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/BaseDeDonnee/djangoTables.png">
 <p/>
 
+Les noms utilisés par Django sont assez intuitifs. Les plus importantes sont celles-ci :
+
+* admin_log : contient toutes les informations effectuées par le ou les administrateurs
+* auth_user : Contient les identifiants des différents compte avec leurs mots de passe chiffrés
