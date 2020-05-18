@@ -70,7 +70,7 @@ Il s’agit du développement du site vitrine pour l’instant. Voici un schéma
 <p/>
 
 ### **Priorité n°2 :**   
-En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à la carte (OpenStreetMap) et y voir tous les points de repères.  
+En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir à tout les points de repères étant affichés sur la carte.  
 
 Cette carte provenant de l'API OSM, plus précisément leeflet, sera sur la page "Accueil". C'est à dire que lorsque je me trouve à n'importe quel endroit du site et que je click sur l'onglet "Acceuil", je serai automatiquement redirigé vers cette carte. Chaque points de repères (implémenté dynamiquement via la base de donnée où sont les coordonnées) sera cliquable et renverra vers la sous-page descriptive du point d’intérêt en question (cette sous page sera développer prochainement). Nous arriverons donc à l'URL ../pointBio/id.  
 
