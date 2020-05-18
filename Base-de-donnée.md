@@ -15,3 +15,9 @@ La ressource principalement utilisé est ici le détail des points de biodiversi
 Ceci afin de facilement trier par catégorie de famille ou de parcours dynamiquement.
 
 A savoir que d'autre informations concernant le contenu n'a pas encore été fournit par le client. Comme le contenu multimédia mais ce seront simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).
+
+## Table automatique à Django
+
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/BaseDeDonnee/djangoTables.png">
+<p/>
