@@ -1,5 +1,7 @@
 # Structure des tables
 
+## Nos tables
+
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/DataBase_Tables.png">
 <p/>
@@ -16,7 +18,7 @@ Ceci afin de facilement trier par catégorie de famille ou de parcours dynamique
 
 A savoir que d'autre informations concernant le contenu n'a pas encore été fournit par le client. Comme le contenu multimédia mais ce seront simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).
 
-## Table automatique à Django
+## Tables automatiquement généré via Django
 
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/BaseDeDonnee/djangoTables.png">
