@@ -18,6 +18,8 @@ Ceci afin de facilement trier par catégorie de famille ou de parcours dynamique
 
 A savoir que d'autre informations concernant le contenu n'a pas encore été fournit par le client. Comme le contenu multimédia mais ce seront simplement des liens renvoyant vers la plateforme de streaming (Youtube/Soundcloud).
 
+N'ayant pas reçu beaucoup d'informations de la part du client, il ne nous est pas nécessaire de créer plus de tables. 
+
 ## Tables automatiquement généré via Django
 
 <p align="center">
