@@ -21,15 +21,17 @@ N'ayant donc eu qu'une seul réunion (à l'Ephec) et peu d'information concernan
 * Cahier des charges/User stories
 * Script data Base
 * React Routing
-
 ### Conclusion perso :
+
 
 ## Victor
 
 * Script data base
 * Wiki
 * User Stories
+* Maquette wiki
 ### Conclusion perso :
+
 
 ## Igor
 
