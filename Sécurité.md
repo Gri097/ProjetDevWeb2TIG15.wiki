@@ -11,3 +11,8 @@ Nous utilisons une base de donnée mysql connecté sur le port 3306. Celle ci à
 
 ### Version 
 
+<p align="center">
+   <img size 40% src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/versionReact.png">
+<img size 40% src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/pythonVersion.png">
+<p/>
+
