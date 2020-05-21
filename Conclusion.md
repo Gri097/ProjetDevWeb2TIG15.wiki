@@ -10,18 +10,10 @@ Tout cela m'a été très enrichissant et nécessaire dans mon apprentissage app
 
   **Travail réalisé :**
 
-* Structure de l'arborescence des fichiers (Backend - Frontend) 
-* Implémentation "Backend" du site au complet (Api, création des tables dans la base de donnée,..)
-* Documentation de l'API
-* Finalisation des US 1, 2, 3 et 6:
-   1. Accès au site vitrine (navBar + carte)
-   2. Implémentation de la carte avec les coordonnées(leeflet)
-   3. Implémentation de l'onglet "Points Biodiversités" (détails)
-   4. Compte admin pouvant (add/select/delete/etc..)
-* Structuration du Wiki
-* Cahier des charges/User stories
-* Script data Base
-* React Routing
+* Api (backend)
+* Frontend
+* Sécurité
+* US 1 - 2 - 3 - 4 - 5 - 6 - 8 - 9
 
 
 ## Victor
@@ -30,17 +22,10 @@ Tout cela m'a été très enrichissant et nécessaire dans mon apprentissage app
 
 **Travail réalisé :**
 
-* Script data base
-* Wiki
-* User Stories
-* Maquette wiki
+
 
 ## Igor
 
 **Conclusion perso :**
 
 **Travail réalisé :**
-
-* Script data base
-* Wiki
-* Test leeflet
