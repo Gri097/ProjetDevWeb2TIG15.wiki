@@ -30,15 +30,22 @@ Nous utilisons une base de données **MySQL**
 * Ce compte user est utilisé dans notre code django (Backend) pour communiquer avec la database
 * Port 3306 fermé à l'extérieur, uniquement disponible en localhost
 
+**Création du compte + Permission**
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/script%20MySQL/MySQL1.png">
 <p/>
+
+**Test de connexion avec le compte dédié**
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/script%20MySQL/MySQL2.png">
 <p/>
+
+**Test des permissions**
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/script%20MySQL/MySQL3.png">
 <p/>
+
+**Utilsiation du compte dédié lors de la connexion à la db dans notre fichier « settings »**
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/script%20MySQL/MySQL4.png">
 <p/>
