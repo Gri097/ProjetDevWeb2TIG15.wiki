@@ -7,7 +7,7 @@
 
 **Structure**
 
-* [DataBase](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/Base-de-donn%C3%A9e)
+* [Base de donnée](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/Base-de-donn%C3%A9e)
 * [Backend](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/Structure-Backend)
 * [Frontend](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/Structure-Frontend)
 
