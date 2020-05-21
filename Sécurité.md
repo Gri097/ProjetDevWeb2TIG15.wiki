@@ -14,9 +14,9 @@
 | Ubuntu| | 
 | Reactjs | 16.13.1 |
 | Python | 3.6.9 |
-| Django     | |
-| npm | |
-| node.js  |  |
+| Django  | 3.0.4 |
+| npm | 6.14.4 |
+| node.js  | v12.16.2 |
 
 
 
