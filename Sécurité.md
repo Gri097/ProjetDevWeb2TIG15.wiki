@@ -1,13 +1,18 @@
 ## Sécurité niveau serveur 
 
-
+* Port ouvert :
+   1. 8000 (pour l'api django)
+   2. 3000 (pour l'apli Reactjs)
+* Tout les autres port sont fermé et non accessible de l'extérieur
+* hébergé sur une machine Linux Ubuntu 
+* ...
 
 ## Sécurité niveau Logiciel
 
 | Logiciel | Version|
 |:-:|:-:|
 | Ubuntu| | 
-| React | 16.13.1 |
+| Reactjs | 16.13.1 |
 | Python | 3.6.9 |
 | Django     | |
 | npm | |
