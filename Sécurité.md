@@ -5,7 +5,6 @@
    2. 3000 (pour l'apli Reactjs)
 * Tout les autres port sont fermé et non accessible de l'extérieur
 * Hébergé sur une machine Linux Ubuntu 
-* ...
 
 ## Sécurité niveau Logiciel
 
