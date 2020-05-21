@@ -9,7 +9,7 @@ N'ayant donc eu qu'une seul réunion (à l'Ephec) et peu d'information concernan
 
 ## Robin
 
-**Conclusion perso**
+ **Conclusion :**
 
 Je suis content du résultat du projet quand je regarde l'expérience que nous avions il y'a de ça 3 mois mais en même temps déçu de ne pas avoir fini certaines fonctionnalité ou encore finaliser le tout. Néanmoins ce projet m'a permit d'acquérir énormément d'expérience dans le développement d'un application Web. Ayant touché à tout les aspects de notre application, j'ai appris à maîtriser des framework qui m’étais inconnu il y'a de ça 3 mois.
  
@@ -17,7 +17,7 @@ Nous avons du faire face à pas mal de challenge comme la crise sanitaire actuel
 
 Tout cela m'a été très enrichissant et nécessaire dans mon apprentissage apprentissage afin de mieux me préparer dans mon futur professionnel.
 
-**Travail réalisé**
+  **Travail réalisé :**
 
 * Structure de l'arborescence des fichiers (Backend - Frontend) 
 * Implémentation "Backend" du site au complet (Api, création des tables dans la base de donnée,..)
@@ -35,9 +35,9 @@ Tout cela m'a été très enrichissant et nécessaire dans mon apprentissage app
 
 ## Victor
 
-**Conclusion perso**
+**Conclusion perso :**
 
-**Travail réalisé**
+**Travail réalisé :**
 
 * Script data base
 * Wiki
@@ -46,9 +46,9 @@ Tout cela m'a été très enrichissant et nécessaire dans mon apprentissage app
 
 ## Igor
 
-**Conclusion perso**
+**Conclusion perso :**
 
-**Travail réalisé**
+**Travail réalisé :**
 
 * Script data base
 * Wiki
