@@ -52,5 +52,4 @@ Tout cela m'a été très enrichissant et nécessaire dans mon apprentissage app
 
 * Script data base
 * Wiki
-* User Stories
 * Test leeflet
