@@ -18,7 +18,7 @@
 
 ## Sécurité niveau Base de données
 
-Nous utilisons une base de données MySQL
+Nous utilisons une base de données **MySQL**
 
 * Création d'un compte user :
     1. (script ainsi que les permissions à venir)
