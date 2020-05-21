@@ -83,6 +83,12 @@ La carte de LLN ressemblera à celle-ci:
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/CarteLLN.png"> 
 <p/>
+
+#### Implémentation supplémentaire US 2:
+
+* Bouton permettant de se localiser sur la carte
+* Icone ouvrante permettant de choisir une vue satellite ou normal de la carte
+* Dans cette même icone le traçage ds différents parcours (à sélectionner aussi dans l'icone) 
   
 ### **Priorité n°3 :**  
 En tant qu’utilisateur, lorsque je me rends sur l’application web, j’ai besoin d’avoir accès à une liste afin d'y voir tous les points de repères.
