@@ -13,8 +13,8 @@ En bref l’écosystème représentant si bien la ville de Louvain-La-Neuve.
 
 ### Construit avec
 
+- Ubuntu (Linux)
 - Webstorm 
-- Pycharm
 - VSCode
 
 ### Auteurs
