@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki)
 * [Cahier des charges](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/Cahier-des-charges)
-* [User stories backlog](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/US)
+* [User stories backlog](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/User-Stories)
 * [Choix des technologies](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/Choix-technologiques)
 
 **Structure**
