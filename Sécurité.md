@@ -11,12 +11,13 @@
 
 | Logiciel | Version|
 |:-:|:-:|
-| Ubuntu| 18.04 | 
+| Ubuntu| 18.04.1 | 
 | Reactjs | 16.13.1 |
-| Python | 3.6.9 |
-| Django  | 3.0.4 |
 | npm | 6.14.4 |
 | node.js  | v12.16.2 |
+| Python | 3.6.9 |
+| Django  | 3.0.4 |
+| MySQL | 5.7.30 |
 
 
 
