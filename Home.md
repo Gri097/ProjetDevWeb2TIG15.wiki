@@ -10,6 +10,14 @@ A ce jour, La ville de LLN dispose seulement d’un parcours touristique à trav
 En bref l’écosystème représentant si bien la ville de Louvain-La-Neuve.
 
 
+### Client
+
+* Un rendez-vous à l'Ephec avec les clients
+* Un échange de mail avec la personne se chargeant du Contact
+
+N'ayant donc eu qu'une seul réunion (à l'Ephec) et peu d'information concernant les besoin du client, nous avons décidé d'avancer avec le peu d'information connue.
+
+
 
 ### Construit avec
 
