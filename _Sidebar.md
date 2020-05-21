@@ -19,3 +19,7 @@
 **Getting Started**
 
 * [Installation](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/Installation)
+
+**Approche du Projet**
+
+* [Conclusion](https://github.com/Gri097/ProjetDevWeb2TIG15/wiki/Conclusion)
