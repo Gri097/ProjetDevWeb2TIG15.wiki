@@ -11,7 +11,7 @@
 
 | Logiciel | Version|
 |:-:|:-:|
-| Ubuntu| | 
+| Ubuntu| 18.04 | 
 | Reactjs | 16.13.1 |
 | Python | 3.6.9 |
 | Django  | 3.0.4 |
