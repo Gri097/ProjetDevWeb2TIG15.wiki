@@ -4,8 +4,17 @@
 
 ## Sécurité niveau Logiciel
 
-| Logiciel| Version| |----------|:-------------:|
-| col 1 is| left-aligned | $1600 |
+| Logiciel | Version|
+|:-:|:-:|
+| Ubuntu| | 
+| React | 16.13.1 |
+| Python | 3.6.9 |
+| Django     | |
+| npm | |
+| node.js  |  |
+
+
+
 
 ## Sécurité niveau Base de données
 
