@@ -25,11 +25,3 @@ Nous utilisons une base de données MySQL
     2. Uniquement accès à la database : "db_arbres_remarquables"
 * Ce compte user est utilisé dans notre code django (Backend) pour communiquer avec la database
 * Port 3306 fermé à l'extérieur, uniquement disponible en localhost
-
-### Version 
-
-<p align="center">
-   <img size 40% src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/versionReact.png">
-<img size 40% src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/pythonVersion.png">
-<p/>
-
