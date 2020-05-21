@@ -26,12 +26,19 @@
 
 Nous utilisons une base de données **MySQL**
 
-* Création d'un compte user :
-    1. (script ainsi que les permissions à venir)
-    2. Uniquement accès à la database : "db_arbres_remarquables"
+* Création d'un compte mysql_user avec des accès restreint
 * Ce compte user est utilisé dans notre code django (Backend) pour communiquer avec la database
 * Port 3306 fermé à l'extérieur, uniquement disponible en localhost
 
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/script%20MySQL/MySQL1.png">
+<p/>
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/script%20MySQL/MySQL2.png">
+<p/>
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/script%20MySQL/MySQL3.png">
+<p/>
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/script%20MySQL/MySQL4.png">
 <p/>
