@@ -4,7 +4,7 @@
    1. 8000 (pour l'api django)
    2. 3000 (pour l'apli Reactjs)
 * Tout les autres port sont fermé et non accessible de l'extérieur
-* hébergé sur une machine Linux Ubuntu 
+* Hébergé sur une machine Linux Ubuntu 
 * ...
 
 ## Sécurité niveau Logiciel
