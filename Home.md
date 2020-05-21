@@ -15,6 +15,7 @@ En bref l’écosystème représentant si bien la ville de Louvain-La-Neuve.
 
 - Webstorm 
 - Pycharm
+- VSCode
 
 ### Auteurs
 
