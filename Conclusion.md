@@ -13,7 +13,7 @@ Tout cela m'a été très enrichissant et nécessaire dans mon apprentissage app
 * Api (backend)
 * Frontend
 * Sécurité
-* US 1 - 2 - 3 - 4 - 5 - 6 - 8 - 9
+* Us1/ Us2/ Us3/ Us4/ Us5/ Us6/ Us8/ Us9
 
 
 ## Victor
