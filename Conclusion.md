@@ -2,11 +2,17 @@
 
  **Conclusion :**
 
-Je suis assez satisfait du résultat actuel du projet lorsque je regarde l'expérience que nous avions il y'a de ça 3 mois mais en même temps déçu de ne pas avoir fini certaines fonctionnalité ou encore finaliser le tout. Néanmoins ce projet m'a permit d'acquérir énormément d'expérience dans le développement d'un application Web. Ayant touché à tout les aspects de notre application, j'ai appris à maîtriser des framework qui m’étais inconnu il y'a de ça 3 mois.
+Je suis assez satisfait du résultat actuel du projet lorsque je regarde l'expérience que nous avions il y a de ça 3 mois mais en même temps déçu de ne pas avoir fini certaines fonctionnalités ou encore finaliser le tout. Néanmoins ce projet m'a permis d'acquérir une bonne expérience dans le développement d'une application Web. Ayant touché à tous les aspects de notre application, j'ai appris à maîtriser des « framework » qui m’était inconnu il y a de ça 3 mois.
  
-Nous avons du faire face à pas mal de challenge comme la crise sanitaire actuelle qui nous à fortement ralenti dans notre années scolaire, tout les autres projets en cours sur le coté, malheureusement une charge de travaille pas souvent équitable et pour finir un manque de communication avec le client, celui-ci n'étant pas fort disponible.
+Nous avons dû faire face à pas mal de challenge comme la crise sanitaire actuelle qui nous à fortement ralenti dans notre année scolaire, tous les autres projets en cours sur le coté, malheureusement une charge de travaille pas souvent équitable et pour finir un manque de communication avec le client, celui-ci n'étant pas fort disponible.
 
-Tout cela m'a été très enrichissant et nécessaire dans mon apprentissage apprentissage afin de mieux me préparer dans mon futur professionnel.
+J'aimerais aborder quelques points tels que :
+
+* Etant donné que nous n'avions pas de cours de programmation (Tp) lors de ce 2ème quadrimestre mais entièrement de l'auto apprentissage, cela ne m'a malheureusement pas permis de bien apprendre. Ainsi que le faite de suivre des tutoriels ne me permettra peut-être pas de reproduire tout ce dont j'ai su faire, mais sans aide. Nous n'avions fait qu'un an et demi de programmation et pour ma part suivre des Tp et avoir un travail journalier chaque semaine m'aurait été d'autant plus bénéfique. 
+* Je suis conscient que ce projet était conséquent et que nous devions y consacrer beaucoup de temps, cependant le temps mit pour celui-ci à malheureusement du m'obliger à délaisser certains autre cours/projet. Le temps consacré en grande partie à l'auto apprentissage à été énorme et peut-être pas autant efficace que de vraies séances de Tp.
+* En dernier lieu, le retard lors des coachings nous a beaucoup bloqués. Passant dans les derniers groupes de la journée (14h30) nous nous retrouvions souvent à passer 3 - 4 heures après l'heure prévue. En conséquence, nous n'osions donc pas toucher à notre projet peur de créer une petite erreur pouvant foirer la démo du coaching, ou encore le stresse de travailler sur un autre cours en ayant la pression de devoir être au taquet du retard en cours, celui-ci étant assez conséquent. 
+
+Pour finir, je pense quand même avoir acquis pas mal d'expérience utile pour mon futur professionnel. j'ai fortement apprécié développé ce projet, voir chaque semaine son évolution et peut-être le voir un jour en déploiement.
 
   **Travail réalisé :**
 
