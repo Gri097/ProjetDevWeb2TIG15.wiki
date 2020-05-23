@@ -12,7 +12,7 @@ J'aimerais aborder quelques points tels que :
 * Je suis conscient que ce projet était conséquent et que nous devions y investir beaucoup de temps, cependant le temps réellement consacré pour celui-ci à malheureusement du m'obliger à délaisser certains autre cours/projet. Le temps consacré en grande partie à l'auto apprentissage à été énorme et peut-être pas autant efficace que de vraies séances de Tp.
 * En dernier lieu, le retard lors des coachings nous a beaucoup bloqués. Passant dans les derniers groupes de la journée (14h30) nous nous retrouvions souvent à passer 3 - 4 heures après l'heure prévue. Par moment même un lendemain matin alors que nous avions examen dans l'après midi. En conséquence, nous n'osions donc pas toucher à notre projet peur de créer une petite erreur pouvant foirer la démo du coaching, ou encore le stresse de travailler sur un autre cours en ayant la pression de devoir être au taquet du retard en cours, celui-ci étant assez conséquent. 
 
-Pour finir, je pense quand même avoir acquis pas mal d'expérience utile pour mon futur professionnel. j'ai fortement apprécié développé ce projet, voir chaque semaine son évolution et peut-être le voir un jour en déploiement.
+Pour finir, je pense quand même avoir acquis pas mal d'expérience utile pour mon futur professionnel. j'ai fortement apprécié développé ce projet, voir chaque semaine petit à petit l'évolution de celui-ci et j'espère peut-être le voir un jour en déploiement.
 
   **Travail réalisé :**
 
