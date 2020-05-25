@@ -1,4 +1,4 @@
-# Django project
+# Django project (structure en **MVT**)
 
 ## Détail de la structure des fichiers du Backend
 Ici se trouve les 2 dossiers principaux, le premier étant notre application Web ("biodiversite") et le deuxième étant notre projet Web ("projetDevWeb"). 
