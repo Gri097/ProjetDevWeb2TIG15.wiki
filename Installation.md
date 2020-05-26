@@ -34,8 +34,9 @@
 
 ### Résultat sur le serveur:
 
-1. npm run build
-2. npm 
+1. **sudo npm run build**
+2. **sudo npm install -g serve**
+2. **sudo serve -s build**
 
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/installationFrontend/build.png">
