@@ -1,7 +1,7 @@
 > Castermane Robin, Cotton Victor, VanDervelden Igor 
 # **Projet** UCL
 
-<a href="http://robin.castermane.be:3000/">Biodiversité LLN</a>
+
 
 ### Parcours Biodiversité  
   
@@ -37,8 +37,7 @@ Numéro de groupe : 15
 
 ### Ressources 
 
-Trello :
-https://trello.com/b/zrmeKJCv/developpement-web-2ti
+* <a href="http://robin.castermane.be:3000/">Biodiversité LLN</a>
+* <a href="https://trello.com/b/zrmeKJCv/developpement-web-2ti">Trello</a>
+* <a href="https://clockify.me/projects/5e3a92bacaa2c06dc35ae648/edit">Clockify </a>
 
-Clockify :
-https://clockify.me/projects/5e3a92bacaa2c06dc35ae648/edit
