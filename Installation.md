@@ -34,6 +34,9 @@
 
 ### Résultat sur le serveur:
 
+1. npm run build
+2. npm 
+
 <p align="center">
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/installationFrontend/build.png">
 <p/>
