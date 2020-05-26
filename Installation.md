@@ -7,9 +7,11 @@
 ### Backend
 
 * Prérequis :
-  1. Install **python** (3.6.9)
-  2. Install **pip3**
-  3. A text editor (VSCode)
+  >  Install **python** (3.6.9)
+
+  >  Install **pip3**
+
+  >  A text editor (VSCode)
 
 * **cd** to the directory where **requirements.txt** is located.
 * activate your **virtualenv** (source env/bin/activate --> on Ubuntu).
@@ -32,4 +34,6 @@
 
 ### Résultat sur le serveur:
 
-
+<p align="center">
+<img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/installationFrontend/build.png">
+<p/>
