@@ -25,7 +25,8 @@
 <img size="40%" src="https://github.com/Gri097/ProjetDevWeb2TIG15/blob/master/Cahier%20des%20charges/structureFrontend/utilisationProps.png"> 
 <p/>
 
-Sur la première image Vous observerez l'utilisation du Component « PointBio » où est passé des paramètres tel que le nom français. Celui-ci est donc récupéré dans le Component en question et utilisé via un « props » (voir 2ème image). 
+- Sur la première image Vous observerez l'utilisation du Component « PointBio » où est passé des paramètres tel que le nom français. 
+- Celui-ci est donc récupéré dans le Component en question et utilisé via un « props » (voir 2ème image). 
 
 
 
