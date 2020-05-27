@@ -1,12 +1,15 @@
 ## Sécurité niveau serveur 
 
 * Port ouvert :
-   1. 8000 (pour l'api django)
-   2. 3000 (pour l'apli Reactjs)
+   - 8000 (pour l'api django)
+   - 3000 (pour l'apli Reactjs)
 * Tout les autres port sont fermé et non accessible de l'extérieur
 * Hébergé sur une machine Linux Ubuntu 
-* Serveur prolian 350 generation 9 avec un vmware 6.7 (couche de virtualisation)
+* Serveur :
+   - ProLiant 350 Gen9 
+   - avec un vmware 6.7 (couche de virtualisation)
 * FireWall à l'entrée du réseau hébergeur, avec un système antivirus et intrusion détection actif (IDP)
+* Réseau : home.pcml.be
 
 ## Sécurité niveau Logiciel
 
